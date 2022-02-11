@@ -1,4 +1,4 @@
-[//]: # (This file was generated from: doc/template/01-Sysmac-Cmd.mdt using the documentation_builder package on: 2022-02-09 15:01:24.143386.)
+[//]: # (This file was generated from: doc/template/01-Sysmac-Cmd.mdt using the documentation_builder package on: 2022-02-11 13:23:20.930178.)
 <a id='sysmac-cmd'></a>
 # sysmac_cmd
 sysmac_cmd is a command line tool to help you as a developer to do tedious

@@ -1,4 +1,4 @@
-[//]: # (This file was generated from: doc/template/Home.mdt using the documentation_builder package on: 2022-02-09 15:01:24.150453.)
+[//]: # (This file was generated from: doc/template/Home.mdt using the documentation_builder package on: 2022-02-11 13:23:20.938157.)
 [![Code Repository](https://img.shields.io/badge/repository-git%20hub-informational)](https://github.com/nils-ten-hoeve/sysmac_cmd)
 [![Github Wiki](https://img.shields.io/badge/documentation-wiki-informational)](https://github.com/nils-ten-hoeve/sysmac_cmd/wiki)
 [![GitHub Stars](https://img.shields.io/github/stars/nils-ten-hoeve/sysmac_cmd)](https://github.com/nils-ten-hoeve/sysmac_cmd/stargazers)
@@ -21,3 +21,4 @@
   - [Why](https://github.com/nils-ten-hoeve/sysmac_cmd/wiki/03-Generating-User-Alarms#why)
   - [How](https://github.com/nils-ten-hoeve/sysmac_cmd/wiki/03-Generating-User-Alarms#how)
 - [to indicate that these texts need to be translated by the translator agency.](https://github.com/nils-ten-hoeve/sysmac_cmd/wiki/03-Generating-User-Alarms#to-indicate-that-these-texts-need-to-be-translated-by-the-translator-agency-)
+- [Priority](https://github.com/nils-ten-hoeve/sysmac_cmd/wiki/03-Generating-User-Alarms#priority)
