@@ -115,7 +115,7 @@ A component code can be placed anywhere in a comment. It will be filtered out an
     <td></td>
   </tr>
   <tr>
-    <td>    event1</td>
+    <td>&nbsp;&nbsp;&nbsp;&nbsp;event1</td>
     <td>VbBoolean</td>
     <td>110s3 system air pressure too low</td>
   </tr>
