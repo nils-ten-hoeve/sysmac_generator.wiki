@@ -95,7 +95,7 @@ A component code can be placed anywhere in a comment. It will be filtered out an
 | Name | Type | Comment |
 | --- | --- | --- |
 | sEvent | Struct |  |
-|   * event1 | VbBoolean | 110s3 system air pressure too low |
+|    event1 | VbBoolean | 110s3 system air pressure too low |
 
 | Generated Events |
 | Expression | Component Code | Component Code |
