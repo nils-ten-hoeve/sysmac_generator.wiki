@@ -100,11 +100,27 @@ A component code can be placed anywhere in a comment. It will be filtered out an
 |    event1 | VbBoolean | 110s3 system air pressure too low |
 
 
-**Generated Events:**
-| Expression | Component Code | Component Code |
-| --- | --- | --- |
-| EventGlobal.event1 | 110s3 | System air pressure too low |
+<table>
+  <tr>
+    <th colspan="3" >Data Types</th>
+  </tr>
+  <tr>
+    <th>Name</th>
+    <th>Type</th>
+    <th>Comment</th>
+  </tr>
+  <tr>
+    <td>sEvent</td>
+    <td>Struct</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>    event1</td>
+    <td>VbBoolean</td>
+    <td>110s3 system air pressure too low</td>
+  </tr>
 
+</table>
 
 
 <table>
