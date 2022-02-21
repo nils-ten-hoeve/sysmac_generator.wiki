@@ -93,11 +93,21 @@ A component code can be placed anywhere in a comment. It will be filtered out an
 | EventGlobal | sEvent |  |
 
 
-**Data Types:**
-| Name | Type | Comment |
-| --- | --- | --- |
-| sEvent | Struct |  |
-|    event1 | VbBoolean | 110s3 system air pressure too low |
+<table>
+  <tr>
+    <th colspan="3" >Variable</th>
+  </tr>
+  <tr>
+    <th>Name</th>
+    <th>Type</th>
+    <th>Comment</th>
+  </tr>
+  <tr>
+    <td>EventGlobal</td>
+    <td>sEvent</td>
+    <td></td>
+  </tr>
+</table>
 
 
 <table>
