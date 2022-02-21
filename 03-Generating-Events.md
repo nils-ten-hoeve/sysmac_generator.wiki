@@ -105,3 +105,12 @@ A component code can be placed anywhere in a comment. It will be filtered out an
 | --- | --- | --- |
 | EventGlobal.event1 | 110s3 | System air pressure too low |
 
+<table>
+  <tr>
+    <td>One</td>
+    <td>Two</td>
+  </tr>
+  <tr>
+    <td colspan="2">Three</td>
+  </tr>
+</table>
