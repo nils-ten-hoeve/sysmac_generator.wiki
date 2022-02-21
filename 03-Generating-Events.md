@@ -120,3 +120,20 @@ A component code can be placed anywhere in a comment. It will be filtered out an
     <td>Tree</td>
   </tr>
 </table>
+
+
+<table style="width:100%">
+  <tr>
+    <th colspan="3" >Person 1</th>
+  </tr>
+  <tr>
+    <th>Emil</th>
+    <th>Tobias</th>
+    <th>Linus</th>
+  </tr>
+  <tr>
+    <td>16</td>
+    <td>14</td>
+    <td>10</td>
+  </tr>
+</table>
