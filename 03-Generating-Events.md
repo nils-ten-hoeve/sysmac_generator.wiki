@@ -105,35 +105,20 @@ A component code can be placed anywhere in a comment. It will be filtered out an
 | --- | --- | --- |
 | EventGlobal.event1 | 110s3 | System air pressure too low |
 
+
+
 <table>
-  <tr colspan="3">
-    <th>Generated Events</th>
-  </tr>
- <tr>
-    <th>One</th>
-    <th>Two</th>
-    <th>Tree</th>
+  <tr>
+    <th colspan="3" >Generated Events</th>
   </tr>
   <tr>
-    <td>One</td>
-    <td>Two</td>
-    <td>Tree</td>
-  </tr>
-</table>
-
-
-<table style="width:100%">
-  <tr>
-    <th colspan="3" >Person 1</th>
+    <th>Expression</th>
+    <th>Component Code</th>
+    <th>Component Code</th>
   </tr>
   <tr>
-    <th>Emil</th>
-    <th>Tobias</th>
-    <th>Linus</th>
-  </tr>
-  <tr>
-    <td>16</td>
-    <td>14</td>
-    <td>10</td>
+    <td>EventGlobal.event1</td>
+    <td>110s3</td>
+    <td>System air pressure too low</td>
   </tr>
 </table>
