@@ -1,10 +1,10 @@
-[//]: # (This file was generated from: doc/template/01-Sysmac-Generator.mdt using the documentation_builder package on: 2022-03-03 10:41:32.391399.)
+[//]: # (This file was generated from: doc/template/01-Sysmac-Generator.mdt using the documentation_builder package on: 2022-03-03 10:52:29.659212.)
 <a id='sysmac-generator'></a>
 # Sysmac Generator
 sysmac_generator is a command line tool to help you as a developer to do tedious
 tasks with [Omron Sysmac projects](https://automation.omron.com/en/us/products/family/sysstdio).
 
-It generates files by reading [SysmacProjectFile](https://github.com/nils-ten-hoeve/sysmac_generator/wiki/01-Sysmac-Generator#sysmac-project-file)s and [TemplateFile](https://github.com/nils-ten-hoeve/sysmac_generator/wiki/01-Sysmac-Generator#template-file)s.
+It generates files by reading [SysmacProjectFile](https://github.com/nils-ten-hoeve/sysmac_generator/wiki/01-Sysmac-Generator#sysmac-project-file)s and [TemplateFile](https://github.com/nils-ten-hoeve/sysmac_generator/wiki/01-Sysmac-Generator#template-files)s.
 These files can than be used to import into Sysmac or other programs.
 
 
@@ -29,29 +29,29 @@ e.g.: 4321DE06-Evisceration-001-005-to_be_installed.smc2
 * &lt;not installed reason&gt;= optional text explaining why this version is not the latest version at the customer.
 
 
-<a id='template-file'></a>
-# Template File
-[TemplateFile](https://github.com/nils-ten-hoeve/sysmac_generator/wiki/01-Sysmac-Generator#template-file) files are text files such as:
+<a id='template-files'></a>
+# Template Files
+[TemplateFile](https://github.com/nils-ten-hoeve/sysmac_generator/wiki/01-Sysmac-Generator#template-files) files are text files such as:
 * [csv files](https://en.wikipedia.org/wiki/Comma-separated_values)
 * [json files](https://en.wikipedia.org/wiki/JSON)
 * [xml files](https://en.wikipedia.org/wiki/XML)
 * [text files](https://en.wikipedia.org/wiki/Text_file)
 * etc...
 
-[TemplateFile](https://github.com/nils-ten-hoeve/sysmac_generator/wiki/01-Sysmac-Generator#template-file) files can contain [Tag](https://github.com/nils-ten-hoeve/sysmac_generator/wiki/01-Sysmac-Generator#tag)s.
+[TemplateFile](https://github.com/nils-ten-hoeve/sysmac_generator/wiki/01-Sysmac-Generator#template-files) files can contain [TemplateTag](https://github.com/nils-ten-hoeve/sysmac_generator/wiki/01-Sysmac-Generator#template-tags)s.
 The [SysmacGenerator](https://github.com/nils-ten-hoeve/sysmac_generator/wiki/01-Sysmac-Generator#sysmac-generator):
 * reads these template file(s)
-* does something with the [Tag](https://github.com/nils-ten-hoeve/sysmac_generator/wiki/01-Sysmac-Generator#tag)s
+* does something with the [TemplateTag](https://github.com/nils-ten-hoeve/sysmac_generator/wiki/01-Sysmac-Generator#template-tags)s
 * writes the resulting generated file(s) to disk
 
 
-<a id='tag'></a>
-## Tag
-[TemplateFile](https://github.com/nils-ten-hoeve/sysmac_generator/wiki/01-Sysmac-Generator#template-file)s can contain [Tag](https://github.com/nils-ten-hoeve/sysmac_generator/wiki/01-Sysmac-Generator#tag) texts.
-[Tag](https://github.com/nils-ten-hoeve/sysmac_generator/wiki/01-Sysmac-Generator#tag)s have a special meaning for the [SysmacGenerator](https://github.com/nils-ten-hoeve/sysmac_generator/wiki/01-Sysmac-Generator#sysmac-generator).
-Most [Tag](https://github.com/nils-ten-hoeve/sysmac_generator/wiki/01-Sysmac-Generator#tag)s are replaced by the [SysmacGenerator](https://github.com/nils-ten-hoeve/sysmac_generator/wiki/01-Sysmac-Generator#sysmac-generator) with generated text.
+<a id='template-tags'></a>
+## Template Tags
+[TemplateFile](https://github.com/nils-ten-hoeve/sysmac_generator/wiki/01-Sysmac-Generator#template-files)s can contain [TemplateTag](https://github.com/nils-ten-hoeve/sysmac_generator/wiki/01-Sysmac-Generator#template-tags) texts.
+[TemplateTag](https://github.com/nils-ten-hoeve/sysmac_generator/wiki/01-Sysmac-Generator#template-tags)s have a special meaning for the [SysmacGenerator](https://github.com/nils-ten-hoeve/sysmac_generator/wiki/01-Sysmac-Generator#sysmac-generator).
+Most [TemplateTag](https://github.com/nils-ten-hoeve/sysmac_generator/wiki/01-Sysmac-Generator#template-tags)s are replaced by the [SysmacGenerator](https://github.com/nils-ten-hoeve/sysmac_generator/wiki/01-Sysmac-Generator#sysmac-generator) with generated text.
 
-[Tag](https://github.com/nils-ten-hoeve/sysmac_generator/wiki/01-Sysmac-Generator#tag)s:
+[TemplateTag](https://github.com/nils-ten-hoeve/sysmac_generator/wiki/01-Sysmac-Generator#template-tags)s:
 * are surrounded by double square brackets: [[ ]]
 * contain some kind of information, e.g.:
   * often start with a name or name path:
