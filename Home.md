@@ -1,4 +1,4 @@
-[//]: # (This file was generated from: doc/template/Home.mdt using the documentation_builder package on: 2022-03-02 15:04:00.450584.)
+[//]: # (This file was generated from: doc/template/Home.mdt using the documentation_builder package on: 2022-03-03 07:56:13.990319.)
 <a id='doc-template-badges-mdt'></a>[![Code Repository](https://img.shields.io/badge/repository-git%20hub-informational)](https://github.com/nils-ten-hoeve/sysmac_generator)
 [![Github Wiki](https://img.shields.io/badge/documentation-wiki-informational)](https://github.com/nils-ten-hoeve/sysmac_generator/wiki)
 [![GitHub Stars](https://img.shields.io/github/stars/nils-ten-hoeve/sysmac_generator)](https://github.com/nils-ten-hoeve/sysmac_generator/stargazers)
@@ -25,3 +25,4 @@
   - [How](https://github.com/nils-ten-hoeve/sysmac_generator/wiki/03-Generating-Events#how)
 - [Basic Example](https://github.com/nils-ten-hoeve/sysmac_generator/wiki/03-Generating-Events#basic-example)
 - [Component Code Example](https://github.com/nils-ten-hoeve/sysmac_generator/wiki/03-Generating-Events#component-code-example)
+- [Component Code Site Example](https://github.com/nils-ten-hoeve/sysmac_generator/wiki/03-Generating-Events#component-code-site-example)
