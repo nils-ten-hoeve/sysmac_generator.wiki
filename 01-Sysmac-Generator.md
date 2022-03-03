@@ -1,4 +1,4 @@
-[//]: # (This file was generated from: doc/template/01-Sysmac-Generator.mdt using the documentation_builder package on: 2022-03-03 08:11:27.064423.)
+[//]: # (This file was generated from: doc/template/01-Sysmac-Generator.mdt using the documentation_builder package on: 2022-03-03 08:17:38.423348.)
 <a id='sysmac-generator'></a>
 # Sysmac Generator
 sysmac_generator is a command line tool to help you as a developer to do tedious
@@ -19,14 +19,16 @@ Note that you need to export the
 before using it with [SysmacGenerator](https://github.com/nils-ten-hoeve/sysmac_generator/wiki/01-Sysmac-Generator#sysmac-generator).
 
 A [SysmacProjectFile](https://github.com/nils-ten-hoeve/sysmac_generator/wiki/01-Sysmac-Generator#sysmac-project-file) name should have the following format:
-<site number>-DE<panel number>-<panel name>-<standard version>-<customer version><not installed reason>.smc2
+
+&lt;site number&gt;-DE&lt;panel number&gt;-&lt;panel name&gt;-&lt;standard version&gt;-&lt;customer version&gt;&lt;not installed reason&gt;.smc2
+
 e.g.: 4321DE06-Evisceration-001-005-to_be_installed.smc2
-* <site number>= Meyn layout number
-* <panel number>= Unique number within site (see electrical schematic)
-* <panel name>= See official product name on web site (without line number!)
-* <standard version>= 0-...
-* <customer version>= 0-..., increases with 1 with every new version.
-* <not installed reason>= optional text explaining why this version is not the latest version at the customer.
+* &lt;site number&gt;= Meyn layout number
+* &lt;panel number&gt;= Unique number within site (see electrical schematic)
+* &lt;panel name&gt;= See official product name on web site (without line number!)
+* &lt;standard version&gt;= 0-...
+* &lt;customer version&gt;= 0-..., increases with 1 with every new version.
+* &lt;not installed reason&gt;= optional text explaining why this version is not the latest version at the customer.
 
 
 <a id='template-file'></a>
