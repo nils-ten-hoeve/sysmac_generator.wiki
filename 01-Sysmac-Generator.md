@@ -1,4 +1,4 @@
-[//]: # (This file was generated from: doc/template/01-Sysmac-Generator.mdt using the documentation_builder package on: 2022-03-03 07:56:13.975359.)
+[//]: # (This file was generated from: doc/template/01-Sysmac-Generator.mdt using the documentation_builder package on: 2022-03-03 08:11:27.064423.)
 <a id='sysmac-generator'></a>
 # Sysmac Generator
 sysmac_generator is a command line tool to help you as a developer to do tedious
@@ -17,6 +17,16 @@ This is a file with the *.scm file extension.
 Note that you need to export the
 [Omron Sysmac project](https://automation.omron.com/en/us/products/family/sysstdio)
 before using it with [SysmacGenerator](https://github.com/nils-ten-hoeve/sysmac_generator/wiki/01-Sysmac-Generator#sysmac-generator).
+
+A [SysmacProjectFile](https://github.com/nils-ten-hoeve/sysmac_generator/wiki/01-Sysmac-Generator#sysmac-project-file) name should have the following format:
+<site number>-DE<panel number>-<panel name>-<standard version>-<customer version><not installed reason>.smc2
+e.g.: 4321DE06-Evisceration-001-005-to_be_installed.smc2
+* <site number>= Meyn layout number
+* <panel number>= Unique number within site (see electrical schematic)
+* <panel name>= See official product name on web site (without line number!)
+* <standard version>= 0-...
+* <customer version>= 0-..., increases with 1 with every new version.
+* <not installed reason>= optional text explaining why this version is not the latest version at the customer.
 
 
 <a id='template-file'></a>
