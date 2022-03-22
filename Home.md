@@ -1,4 +1,4 @@
-[//]: # (This file was generated from: doc/template/Home.mdt using the documentation_builder package on: 2022-03-22 09:16:57.096909.)
+[//]: # (This file was generated from: doc/template/Home.mdt using the documentation_builder package on: 2022-03-22 09:58:57.367075.)
 <a id='doc-template-badges-mdt'></a>[![Code Repository](https://img.shields.io/badge/repository-git%20hub-informational)](https://github.com/nils-ten-hoeve/sysmac_generator)
 [![Github Wiki](https://img.shields.io/badge/documentation-wiki-informational)](https://github.com/nils-ten-hoeve/sysmac_generator/wiki)
 [![GitHub Stars](https://img.shields.io/github/stars/nils-ten-hoeve/sysmac_generator)](https://github.com/nils-ten-hoeve/sysmac_generator/stargazers)
@@ -25,6 +25,7 @@
 - [Why events must be generated](https://github.com/nils-ten-hoeve/sysmac_generator/wiki/03-Generating-Events#why-events-must-be-generated)
 - [How events are generated](https://github.com/nils-ten-hoeve/sysmac_generator/wiki/03-Generating-Events#how-events-are-generated)
 - [Event Tags](https://github.com/nils-ten-hoeve/sysmac_generator/wiki/03-Generating-Events#event-tags)
+- [EventGlobal](https://github.com/nils-ten-hoeve/sysmac_generator/wiki/03-Generating-Events#eventglobal)
 - [EventGlobal](https://github.com/nils-ten-hoeve/sysmac_generator/wiki/03-Generating-Events#eventglobal)
 - [Priority](https://github.com/nils-ten-hoeve/sysmac_generator/wiki/03-Generating-Events#priority)
 - [Acknowledge](https://github.com/nils-ten-hoeve/sysmac_generator/wiki/03-Generating-Events#acknowledge)
