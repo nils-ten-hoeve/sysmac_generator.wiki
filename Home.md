@@ -1,4 +1,4 @@
-[//]: # (This file was generated from: doc/template/Home.mdt using the documentation_builder package on: 2022-03-24 14:42:10.444032.)
+[//]: # (This file was generated from: doc/template/Home.mdt using the documentation_builder package on: 2022-04-10 20:01:06.924686.)
 <a id='doc-template-badges-mdt'></a>[![Code Repository](https://img.shields.io/badge/repository-git%20hub-informational)](https://github.com/nils-ten-hoeve/sysmac_generator)
 [![Github Wiki](https://img.shields.io/badge/documentation-wiki-informational)](https://github.com/nils-ten-hoeve/sysmac_generator/wiki)
 [![GitHub Stars](https://img.shields.io/github/stars/nils-ten-hoeve/sysmac_generator)](https://github.com/nils-ten-hoeve/sysmac_generator/stargazers)
@@ -32,6 +32,7 @@
 - [Solution](https://github.com/nils-ten-hoeve/sysmac_generator/wiki/03-Generating-Events#solution)
 - [Tag Override](https://github.com/nils-ten-hoeve/sysmac_generator/wiki/03-Generating-Events#tag-override)
 - [Group](https://github.com/nils-ten-hoeve/sysmac_generator/wiki/03-Generating-Events#group)
+- [Reuse](https://github.com/nils-ten-hoeve/sysmac_generator/wiki/03-Generating-Events#reuse)
 - [Component Code](https://github.com/nils-ten-hoeve/sysmac_generator/wiki/03-Generating-Events#component-code)
 - [Component Code Site](https://github.com/nils-ten-hoeve/sysmac_generator/wiki/03-Generating-Events#component-code-site)
 - [Component Code Panel](https://github.com/nils-ten-hoeve/sysmac_generator/wiki/03-Generating-Events#component-code-panel)
